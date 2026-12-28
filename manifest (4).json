@@ -1,0 +1,28 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "fullscreen",
+  "name": "kiranjay159-car-racing",
+  "orientation": "landscape",
+  "scope": "/Crystal land 3D/",
+  "short_name": "kiranjay159-car-racing",
+  "start_url": "/Crystal land 3D/",
+  "theme_color": "#ffffff",
+  "id": "/Crystal land 3D/",
+  "description": "car racing is an exciting 3D car racing game with beautiful environments, realistic cars, challenging levels, and fun racing experiences. Explore different places, complete races, collect coins, unlock new levels, and enjoy playing with friends.",
+  "lang": "en",
+  "display_override": [
+    "window-controls-overlay"
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "Https:/Kirancarracing/",
+      "id": "Car racing 3D"
+    }
+  ],
+  "categories": [
+    "cars",
+    "games"
+  ]
+}
