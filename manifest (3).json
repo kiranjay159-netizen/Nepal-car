@@ -1,0 +1,30 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "fullscreen",
+  "name": "kiranjay159-car.game",
+  "orientation": "landscape",
+  "scope": "/Crystal land 3D/",
+  "short_name": "kiranjay159-car.game",
+  "start_url": "/Crystal land 3D/",
+  "theme_color": "#ffffff",
+  "id": "Crystal land 3D",
+  "description": "I want make a app.this is game and compition and enjoy game.",
+  "lang": "en",
+  "display_override": [
+    "window-controls-overlay"
+  ],
+  "categories": [
+    "games"
+  ],
+  "share_target": {
+    "method": "GET",
+    "action": "Nepal .car.racing.game",
+    "params": {
+      "title": "Car nepal",
+      "text": "Car ",
+      "url": "Https:/Kirancarracing/",
+      "files": []
+    }
+  }
+}
