@@ -1,0 +1,20 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "standalone",
+  "name": "Car nepal",
+  "orientation": "any",
+  "scope": "/Crystal land 3D/",
+  "short_name": "Car nepal",
+  "start_url": "Https:kirannepalgame",
+  "theme_color": "#ffffff",
+  "share_target": {
+    "method": "GET"
+  },
+  "id": "/Crystal land 3D/",
+  "description": "A realistic 3D car driving game. Explore beautiful locations and enjoy driving.",
+  "lang": "en",
+  "categories": [
+    "games"
+  ]
+}
